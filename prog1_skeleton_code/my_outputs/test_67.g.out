@@ -1,0 +1,11 @@
+RSQUARE         ]          line=1 col=0
+UNION           union      line=1 col=2
+COMMA           ,          line=1 col=9
+LT              <          line=1 col=11
+TYPEDEF         typedef    line=1 col=13
+ID              __V        line=1 col=30
+ID              __P        line=1 col=34
+DECIMAL_LITERAL 043        line=1 col=40
+STRING_LITERAL  C	;\"Þ   line=1 col=63
+STRING_LITERAL  q\     line=1 col=80
+EOF

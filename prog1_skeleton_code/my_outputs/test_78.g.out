@@ -1,0 +1,6 @@
+BITWISEOR       |          line=1 col=0
+ID              __H_       line=1 col=2
+DECIMAL_LITERAL 0          line=1 col=7
+DECIMAL_LITERAL 0          line=1 col=9
+STRING_LITERAL  sr?\     line=1 col=26
+EOF

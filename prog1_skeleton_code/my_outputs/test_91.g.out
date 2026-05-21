@@ -1,0 +1,5 @@
+VOID            void       line=1 col=0
+ID              ____ru__   line=1 col=6
+DECIMAL_LITERAL 0X3e5      line=1 col=18
+STRING_LITERAL  R	     line=1 col=39
+EOF

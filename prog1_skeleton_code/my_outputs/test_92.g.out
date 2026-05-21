@@ -1,0 +1,12 @@
+WHILE           while      line=1 col=0
+RSQUARE         ]          line=1 col=6
+CONST           const      line=1 col=8
+VOID            void       line=1 col=14
+ID              __X_CU     line=1 col=22
+ID              __NE       line=1 col=29
+ID              _S0        line=1 col=37
+ID              _P         line=1 col=43
+DECIMAL_LITERAL 0354       line=1 col=47
+DECIMAL_LITERAL 07         line=1 col=53
+STRING_LITERAL  Z'U      line=1 col=73
+EOF

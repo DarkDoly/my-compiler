@@ -1,0 +1,10 @@
+LSQUARE         [          line=1 col=0
+ID              ____H      line=1 col=2
+ID              _i         line=1 col=12
+DECIMAL_LITERAL 93         line=1 col=15
+DECIMAL_LITERAL 0x3e       line=1 col=19
+STRING_LITERAL  AW      line=1 col=38
+STRING_LITERAL  L,?    line=1 col=59
+STRING_LITERAL  z¦      line=1 col=77
+STRING_LITERAL  b\"?     line=1 col=95
+EOF

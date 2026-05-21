@@ -1,0 +1,8 @@
+OR              ||         line=1 col=0
+ID              _C         line=1 col=4
+ID              __a__i4    line=1 col=11
+DECIMAL_LITERAL 07         line=1 col=20
+STRING_LITERAL  S
+
+Ï      line=1 col=38
+EOF

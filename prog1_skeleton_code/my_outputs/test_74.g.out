@@ -1,0 +1,13 @@
+RPAREN          )          line=1 col=0
+AND             &&         line=1 col=5
+ASSIGN          =          line=1 col=8
+RSQUARE         ]          line=1 col=10
+ID              _Ra_7      line=1 col=12
+ID              _s         line=1 col=19
+ID              _O         line=1 col=25
+ID              __f_       line=1 col=28
+DECIMAL_LITERAL 65         line=1 col=34
+DECIMAL_LITERAL 1          line=1 col=38
+DECIMAL_LITERAL 00         line=1 col=43
+STRING_LITERAL  M\?Å      line=1 col=62
+EOF

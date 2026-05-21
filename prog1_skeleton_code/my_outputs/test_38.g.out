@@ -1,0 +1,13 @@
+WHILE           while      line=1 col=0
+ID              __yuz      line=1 col=8
+ID              _a         line=1 col=18
+DECIMAL_LITERAL 0x1        line=1 col=25
+STRING_LITERAL  m?L      line=1 col=43
+STRING_LITERAL  N\Òy\"o line=1 col=71
+STRING_LITERAL  Y	ÒUN   line=1 col=94
+STRING_LITERAL  F
+L      line=1 col=106
+STRING_LITERAL  iª      line=1 col=122
+STRING_LITERAL  m?
+?      line=1 col=144
+EOF

@@ -1,0 +1,13 @@
+TYPEDEF         typedef    line=1 col=0
+LPAREN          (          line=1 col=8
+TILDE           ~          line=1 col=10
+TYPEDEF         typedef    line=1 col=12
+ID              __o__      line=1 col=21
+DECIMAL_LITERAL 0XB        line=1 col=32
+DECIMAL_LITERAL 00         line=1 col=36
+STRING_LITERAL  mGf     line=1 col=55
+STRING_LITERAL  HO     line=1 col=73
+STRING_LITERAL  H?Ð      line=1 col=89
+STRING_LITERAL  u
+     line=1 col=107
+EOF

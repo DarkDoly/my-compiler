@@ -1,0 +1,9 @@
+UNION           union      line=1 col=0
+ELSE            else       line=1 col=6
+ID              _C_4i      line=1 col=12
+ID              _K2_1      line=1 col=18
+DECIMAL_LITERAL 37509      line=1 col=27
+STRING_LITERAL  k	NrU    line=1 col=47
+STRING_LITERAL  b\"Â    line=1 col=68
+STRING_LITERAL  I\"óA     line=1 col=85
+EOF

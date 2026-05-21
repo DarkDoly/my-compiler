@@ -1,0 +1,8 @@
+AND             &&         line=1 col=0
+UNION           union      line=1 col=3
+ID              __J6o_9    line=1 col=10
+DECIMAL_LITERAL 0          line=1 col=21
+DECIMAL_LITERAL 04         line=1 col=23
+DECIMAL_LITERAL 0xc        line=1 col=29
+STRING_LITERAL  Q\"     line=1 col=48
+EOF

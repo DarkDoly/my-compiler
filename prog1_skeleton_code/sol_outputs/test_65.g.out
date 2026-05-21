@@ -1,0 +1,8 @@
+STRING          string     line=1 col=0
+RPAREN          )          line=1 col=7
+ID              __QAD      line=1 col=9
+DECIMAL_LITERAL 8          line=1 col=15
+DECIMAL_LITERAL 0xa0       line=1 col=17
+DECIMAL_LITERAL 0xA        line=1 col=22
+STRING_LITERAL  e	      line=1 col=38
+EOF

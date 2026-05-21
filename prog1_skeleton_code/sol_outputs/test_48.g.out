@@ -1,0 +1,8 @@
+TILDE           ~          line=1 col=0
+ID              _z         line=1 col=3
+DECIMAL_LITERAL 0          line=1 col=6
+STRING_LITERAL  S	~rnn   line=1 col=25
+STRING_LITERAL  sÚE      line=1 col=40
+STRING_LITERAL  K?	w    line=1 col=58
+STRING_LITERAL  V\"ËE     line=1 col=72
+EOF

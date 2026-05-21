@@ -1,0 +1,9 @@
+LCURLY          {          line=1 col=0
+ID              ___wl_     line=1 col=4
+ID              ___yV      line=1 col=11
+DECIMAL_LITERAL 0          line=1 col=18
+DECIMAL_LITERAL 0Xc        line=1 col=20
+STRING_LITERAL  N
+?\"R  line=1 col=43
+STRING_LITERAL  zV    line=1 col=62
+EOF

@@ -1,0 +1,16 @@
+LSQUARE         [          line=1 col=0
+STAR            *          line=1 col=3
+LSQUARE         [          line=1 col=5
+ID              ___C       line=1 col=7
+ID              _____I     line=1 col=15
+ID              _w         line=1 col=24
+ID              _d         line=1 col=27
+ID              __p        line=1 col=32
+DECIMAL_LITERAL 0xf        line=1 col=38
+DECIMAL_LITERAL 0XcC       line=1 col=44
+DECIMAL_LITERAL 0          line=1 col=49
+DECIMAL_LITERAL 05         line=1 col=51
+STRING_LITERAL  l	¤Ý
+Åÿ
+  line=1 col=82
+EOF

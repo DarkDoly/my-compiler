@@ -1,0 +1,11 @@
+UNION           union      line=1 col=0
+CONST           const      line=1 col=7
+IF              if         line=1 col=14
+STRING          string     line=1 col=17
+TILDE           ~          line=1 col=24
+LSQUARE         [          line=1 col=28
+BREAK           break      line=1 col=30
+ID              _c0        line=1 col=36
+DECIMAL_LITERAL 0xc        line=1 col=46
+STRING_LITERAL  d\"«    line=1 col=66
+EOF

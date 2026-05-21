@@ -1,0 +1,8 @@
+COMMA           ,          line=1 col=0
+ID              _d         line=1 col=4
+ID              _w_        line=1 col=7
+DECIMAL_LITERAL 0xF        line=1 col=12
+STRING_LITERAL  s'
+@KiP
+  line=1 col=38
+EOF

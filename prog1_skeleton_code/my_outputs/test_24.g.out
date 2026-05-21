@@ -1,0 +1,10 @@
+COMMA           ,          line=1 col=0
+NOT             !          line=1 col=2
+ID              _______n   line=1 col=8
+DECIMAL_LITERAL 9          line=1 col=18
+DECIMAL_LITERAL 2          line=1 col=23
+DECIMAL_LITERAL 0          line=1 col=27
+DECIMAL_LITERAL 0          line=1 col=31
+STRING_LITERAL  rUÄ]      line=1 col=50
+STRING_LITERAL  D      line=1 col=65
+EOF

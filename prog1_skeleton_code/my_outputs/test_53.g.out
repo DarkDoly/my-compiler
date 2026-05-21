@@ -1,0 +1,9 @@
+LSQUARE         [          line=1 col=0
+ID              _z         line=1 col=2
+DECIMAL_LITERAL 043        line=1 col=5
+STRING_LITERAL  M?:
+vZï
+ line=1 col=48
+STRING_LITERAL  e
+k      line=1 col=66
+EOF

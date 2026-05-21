@@ -1,0 +1,7 @@
+ASSIGN          =          line=1 col=0
+ID              _o         line=1 col=3
+ID              __C_b_0    line=1 col=6
+ID              __W_G      line=1 col=15
+DECIMAL_LITERAL 3          line=1 col=21
+STRING_LITERAL  I\"'u    line=1 col=39
+EOF

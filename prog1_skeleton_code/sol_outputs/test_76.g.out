@@ -1,0 +1,8 @@
+FUN             fun        line=1 col=0
+ID              _TB_       line=1 col=4
+ID              __LM       line=1 col=10
+ID              _u7        line=1 col=15
+ID              _c         line=1 col=19
+DECIMAL_LITERAL 563        line=1 col=25
+STRING_LITERAL  U	ÝD      line=1 col=46
+EOF

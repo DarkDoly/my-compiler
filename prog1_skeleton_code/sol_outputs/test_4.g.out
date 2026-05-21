@@ -1,0 +1,11 @@
+AND             &&         line=1 col=0
+RSQUARE         ]          line=1 col=3
+TILDE           ~          line=1 col=6
+VAR             var        line=1 col=9
+STRUCT          struct     line=1 col=13
+VOID            void       line=1 col=22
+ID              _v_A       line=1 col=27
+DECIMAL_LITERAL 0Xa2b      line=1 col=35
+DECIMAL_LITERAL 987        line=1 col=41
+STRING_LITERAL  u'Ô      line=1 col=58
+EOF

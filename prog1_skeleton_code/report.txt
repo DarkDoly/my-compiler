@@ -1,0 +1,2541 @@
+################################################################################
+################################################################################
+var break	)  	var	 ___O	  ____Vp5	_d3j	 9042 	4	"m\t\15\xF\x6e" "V\n\016\x0\b"	"d\f\0\xe\r\rg\0"	//b	 
+
+./tests/test_0.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+}		void * return		&& 	_p			0xb  "r\a\00\x0J" "Y\?\07\x0\a"	"G\?\0\xFA\00\xe"   /*n*/  
+
+./tests/test_1.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+var  _R 	  	_Q	___P	   0	 "w\\\1\xea\a\11"  //	
+
+./tests/test_10.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+&&	_M	0xd	"N\n\0\xb\01a\xa7"	 	"N\a\01\x8\v"		  /*do*/	////	
+
+./tests/test_11.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+, 	_____VL_	__ULo	0X7 	 5	0XBFAF	"k\a\1\x55R\?\x66c\\\1Y\12\x8\12"		/*L*///, 	
+
+./tests/test_12.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+{  	 	{	  	} _T6_ 0		31 	  06	    		"B\\\124\xCf\x62\bc\12"	"V\'\15\x99N"	"K\?\0\x73\1"	 /*b*/ 
+
+./tests/test_13.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+return	___q 	_X_		 	0XB		"M\b\10\x5\113"	//		
+
+./tests/test_14.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+,	 ~ return	_T	_H		____hG   0 	999	0xB 0XF		"y\b\01\x8D\xF\0" "d\?\0\x5\13\02y\"" 	 	"r\n\0\xCD\v\1\10" "G\n\100\x1F\"" "q\f\103\x8AJ\t\r" /*g9E%b*/ 
+
+./tests/test_15.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+{  struct	_l6	0XB		0X9	"S\?\00\x3S\a"					"l\"\106\x2\x8"	"R\t\13\xA\0" 	"R\a\101\x7F\b"		"W\n\000\x7\xCw\0"			"w\t\15\x8Cw" 	/*M*/ 
+
+./tests/test_16.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+&  _qj			21		"C\b\1\xCD\x3E"	"p\f\10\xE\a" "h\a\0\xD\0Q"  	   	"H\b\02\xAq\xbDN"	  	   		 			///*j*//*kjE*/ 
+
+./tests/test_17.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+typedef	__kv_ 9281	"q\t\125\xE\?"	"E\?\0\x47X\v\x9R\x9d" 	 "e\a\1\x5cX\x65V\x5\021\\"			//9 //(<W   /*%Q*/		//	 /*gn*/	
+
+./tests/test_18.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+[	__d3f	_____OBV	   		858	 	 "n\?\1\x2A\r" 	"E\"\11\x3\x6\110\r" 	/*X*///	////ep////A	
+
+./tests/test_19.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+~ struct _Z  ____kE_	0xD		    "w\?\005\xAA\xd9"  	 	/*T*//*i*/ /*Qqs*//*V8>*/	  	  /*!s*/  /*Wp*//*Nrb\?`.*//*=!PK*///		
+
+./tests/test_2.g
+./run.sh: line 5: make: command not found
+.\Parse\antlr_build\Parse\gLexer.java:15: error: duplicate class: Parse.antlr_build.gLexer
+public class gLexer extends Lexer {
+       ^
+.\Parse\antlr_build\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\gLexer.java:15: error: cannot find symbol
+public class gLexer extends Lexer {
+                            ^
+  symbol: class Lexer
+.\Parse\antlr_build\gLexer.java:18: error: cannot find symbol
+	protected static final DFA[] _decisionToDFA;
+	                       ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:19: error: cannot find symbol
+	protected static final PredictionContextCache _sharedContextCache =
+	                       ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                    ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:79: error: cannot find symbol
+	public Vocabulary getVocabulary() {
+	       ^
+  symbol:   class Vocabulary
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:91: error: cannot find symbol
+	public gLexer(CharStream input) {
+	              ^
+  symbol:   class CharStream
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:112: error: cannot find symbol
+	public ATN getATN() { return _ATN; }
+	       ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:124: error: cannot find symbol
+	public static final ATN _ATN =
+	                    ^
+  symbol:   class ATN
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\LexerDriver.java:4: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:5: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Lexer;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:6: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.CharStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:7: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.Token;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:8: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.TokenStream;
+                           ^
+.\Parse\antlr_build\Parse\gLexer.java:11: error: package org.antlr.v4.runtime.dfa does not exist
+import org.antlr.v4.runtime.dfa.DFA;
+                               ^
+.\Parse\antlr_build\Parse\gLexer.java:9: error: package org.antlr.v4.runtime does not exist
+import org.antlr.v4.runtime.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:10: error: package org.antlr.v4.runtime.atn does not exist
+import org.antlr.v4.runtime.atn.*;
+^
+.\Parse\antlr_build\Parse\gLexer.java:12: error: package org.antlr.v4.runtime.misc does not exist
+import org.antlr.v4.runtime.misc.*;
+^
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	                                                ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:16: error: cannot find symbol
+	static { RuntimeMetaData.checkVersion("4.13.2", RuntimeMetaData.VERSION); }
+	         ^
+  symbol:   variable RuntimeMetaData
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:20: error: cannot find symbol
+		new PredictionContextCache();
+		    ^
+  symbol:   class PredictionContextCache
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:50: error: cannot find symbol
+	public static final Vocabulary VOCABULARY = new VocabularyImpl(_LITERAL_NAMES, _SYMBOLIC_NAMES);
+	                                                ^
+  symbol:   class VocabularyImpl
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:71: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:77: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		^
+  symbol:   variable _interp
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:93: error: cannot find symbol
+		_interp = new LexerATNSimulator(this,_ATN,_decisionToDFA,_sharedContextCache);
+		              ^
+  symbol:   class LexerATNSimulator
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:96: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:99: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:102: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:105: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:108: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:111: error: method does not override or implement a method from a supertype
+	@Override
+	^
+.\Parse\antlr_build\gLexer.java:125: error: cannot find symbol
+		new ATNDeserializer().deserialize(_serializedATN.toCharArray());
+		    ^
+  symbol:   class ATNDeserializer
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:127: error: cannot find symbol
+		_decisionToDFA = new DFA[_ATN.getNumberOfDecisions()];
+		                     ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\antlr_build\gLexer.java:129: error: cannot find symbol
+			_decisionToDFA[i] = new DFA(_ATN.getDecisionState(i), i);
+			                        ^
+  symbol:   class DFA
+  location: class gLexer
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+        ^
+  symbol:   class CharStream
+  location: class LexerDriver
+.\Parse\LexerDriver.java:11: error: cannot find symbol
+        CharStream input = CharStreams.fromFileName(args[0]);
+                           ^
+  symbol:   variable CharStreams
+  location: class LexerDriver
+.\Parse\LexerDriver.java:17: error: cannot find symbol
+        Token token;
+        ^
+  symbol:   class Token
+  location: class LexerDriver
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                             ^
+  symbol:   method nextToken()
+  location: variable lexer of type gLexer
+.\Parse\LexerDriver.java:18: error: cannot find symbol
+        while ((token = lexer.nextToken()).getType() != Token.EOF) {
+                                                        ^
+  symbol:   variable Token
+  location: class LexerDriver
+48 errors
+Error: Could not find or load main class Parse.LexerDriver
+Caused by: java.lang.ClassNotFoundException: Parse.LexerDriver
+################################################################################
+union	else		_C_4i _K2_1    37509 	"k\v\10\x9NrU"			"b\"\02\x12\r\xC2" "I\"\04\xf3\101"	/*#,*//*,M"*/ 	
+
+./tests/test_20.g
+./run.sh: line 5: make: command not found

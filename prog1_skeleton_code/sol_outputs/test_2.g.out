@@ -1,0 +1,7 @@
+TILDE           ~          line=1 col=0
+STRUCT          struct     line=1 col=2
+ID              _Z         line=1 col=9
+ID              ____kE_    line=1 col=13
+DECIMAL_LITERAL 0xD        line=1 col=21
+STRING_LITERAL  w?ªÙ      line=1 col=46
+EOF

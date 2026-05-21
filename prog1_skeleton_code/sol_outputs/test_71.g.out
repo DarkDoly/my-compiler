@@ -1,0 +1,9 @@
+LSQUARE         [          line=1 col=0
+ID              ___p       line=1 col=2
+DECIMAL_LITERAL 045        line=1 col=7
+DECIMAL_LITERAL 0X752      line=1 col=11
+DECIMAL_LITERAL 8          line=1 col=17
+STRING_LITERAL  P	`Ï?  line=1 col=47
+STRING_LITERAL  F'
+D      line=1 col=63
+EOF

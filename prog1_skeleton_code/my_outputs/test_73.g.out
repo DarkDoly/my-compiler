@@ -1,0 +1,11 @@
+STRING          string     line=1 col=0
+INT             int        line=1 col=8
+ASSIGN          =          line=1 col=12
+ID              _Z6L       line=1 col=14
+ID              ___F       line=1 col=21
+ID              _F         line=1 col=26
+DECIMAL_LITERAL 60461      line=1 col=34
+DECIMAL_LITERAL 0x7        line=1 col=40
+STRING_LITERAL  x
+×'     line=1 col=59
+EOF

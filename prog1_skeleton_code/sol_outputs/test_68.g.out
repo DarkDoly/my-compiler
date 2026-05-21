@@ -1,0 +1,13 @@
+SEMICOLON       ;          line=1 col=0
+ID              _r_6       line=1 col=4
+ID              __t_       line=1 col=12
+ID              __o_       line=1 col=17
+ID              __U        line=1 col=22
+ID              __v2_      line=1 col=28
+ID              __xl       line=1 col=35
+ID              ____O6     line=1 col=48
+ID              _s_        line=1 col=55
+ID              _WT        line=1 col=60
+DECIMAL_LITERAL 3          line=1 col=67
+STRING_LITERAL  v'Z?  line=1 col=91
+EOF

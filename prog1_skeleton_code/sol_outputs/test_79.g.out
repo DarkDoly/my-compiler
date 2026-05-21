@@ -1,0 +1,7 @@
+RPAREN          )          line=1 col=0
+ID              _Pg        line=1 col=4
+DECIMAL_LITERAL 0          line=1 col=9
+DECIMAL_LITERAL 1          line=1 col=11
+DECIMAL_LITERAL 0          line=1 col=13
+STRING_LITERAL  Hí	\¯    line=1 col=36
+EOF

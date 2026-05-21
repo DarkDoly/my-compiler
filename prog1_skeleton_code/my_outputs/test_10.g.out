@@ -1,0 +1,7 @@
+VAR             var        line=1 col=0
+ID              _R         line=1 col=5
+ID              _Q         line=1 col=12
+ID              ___P       line=1 col=15
+DECIMAL_LITERAL 0          line=1 col=23
+STRING_LITERAL  w\ê	     line=1 col=41
+EOF

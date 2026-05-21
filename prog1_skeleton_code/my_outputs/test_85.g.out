@@ -1,0 +1,9 @@
+LT              <          line=1 col=0
+ID              __z        line=1 col=2
+DECIMAL_LITERAL 0x9cC      line=1 col=7
+STRING_LITERAL  s
+'      line=1 col=31
+STRING_LITERAL  tM´\r6  line=1 col=60
+STRING_LITERAL  l		I    line=1 col=79
+STRING_LITERAL  M	Þm     line=1 col=97
+EOF

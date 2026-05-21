@@ -1,0 +1,7 @@
+RPAREN          )          line=1 col=0
+STAR            *          line=1 col=2
+ID              __R8       line=1 col=4
+ID              __n        line=1 col=9
+DECIMAL_LITERAL 35         line=1 col=14
+STRING_LITERAL  V      line=1 col=32
+EOF

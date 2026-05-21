@@ -1,0 +1,14 @@
+SEMICOLON       ;          line=1 col=0
+IF              if         line=1 col=2
+ID              ______Z8   line=1 col=5
+ID              ____g      line=1 col=14
+DECIMAL_LITERAL 11         line=1 col=21
+DECIMAL_LITERAL 7          line=1 col=26
+DECIMAL_LITERAL 25         line=1 col=30
+DECIMAL_LITERAL 0xBA2      line=1 col=34
+DECIMAL_LITERAL 0          line=1 col=40
+STRING_LITERAL  v?ðû      line=1 col=57
+STRING_LITERAL  q\
+±c    line=1 col=79
+STRING_LITERAL  GS¢	      line=1 col=96
+EOF

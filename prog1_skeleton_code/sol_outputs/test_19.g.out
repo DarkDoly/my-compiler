@@ -1,0 +1,7 @@
+LSQUARE         [          line=1 col=0
+ID              __d3f      line=1 col=2
+ID              _____OBV   line=1 col=8
+DECIMAL_LITERAL 858        line=1 col=22
+STRING_LITERAL  n?*      line=1 col=41
+STRING_LITERAL  E\"	H   line=1 col=63
+EOF

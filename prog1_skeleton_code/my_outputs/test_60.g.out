@@ -1,0 +1,10 @@
+LT              <          line=1 col=0
+ID              _M         line=1 col=5
+DECIMAL_LITERAL 0XB28B     line=1 col=8
+DECIMAL_LITERAL 0          line=1 col=17
+DECIMAL_LITERAL 03         line=1 col=20
+DECIMAL_LITERAL 0552151770 line=1 col=24
+STRING_LITERAL  v
+\"
+ªz·\" line=1 col=68
+EOF

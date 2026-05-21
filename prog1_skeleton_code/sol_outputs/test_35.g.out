@@ -1,0 +1,6 @@
+CONST           const      line=1 col=0
+ID              _C         line=1 col=6
+ID              ____q      line=1 col=11
+DECIMAL_LITERAL 0xfF       line=1 col=17
+STRING_LITERAL  b	      line=1 col=36
+EOF

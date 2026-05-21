@@ -1,0 +1,15 @@
+ADD             +          line=1 col=0
+BITWISEAND      &          line=1 col=2
+ASSIGN          =          line=1 col=5
+RETURN          return     line=1 col=8
+LSQUARE         [          line=1 col=16
+WHILE           while      line=1 col=19
+ID              _T___h     line=1 col=25
+ID              _A         line=1 col=36
+ID              _P         line=1 col=40
+DECIMAL_LITERAL 9          line=1 col=43
+DECIMAL_LITERAL 5239       line=1 col=52
+STRING_LITERAL  k'A
+?     line=1 col=73
+STRING_LITERAL  P0¶V    line=1 col=97
+EOF

@@ -1,0 +1,7 @@
+ELSE            else       line=1 col=0
+ASSIGN          =          line=1 col=10
+ID              ___P       line=1 col=12
+DECIMAL_LITERAL 3          line=1 col=17
+STRING_LITERAL  J
+ÛQ      line=1 col=34
+EOF

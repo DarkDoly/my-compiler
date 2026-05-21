@@ -1,0 +1,8 @@
+RSQUARE         ]          line=1 col=0
+LPAREN          (          line=1 col=2
+ELSE            else       line=1 col=5
+ID              _____J     line=1 col=10
+DECIMAL_LITERAL 0XC        line=1 col=17
+DECIMAL_LITERAL 1          line=1 col=24
+STRING_LITERAL  n\"	Ù'\"Br line=1 col=43
+EOF

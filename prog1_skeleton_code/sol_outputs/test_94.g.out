@@ -1,0 +1,9 @@
+STAR            *          line=1 col=0
+ID              __E6       line=1 col=2
+ID              ___s       line=1 col=8
+ID              __c        line=1 col=13
+DECIMAL_LITERAL 2          line=1 col=18
+DECIMAL_LITERAL 06         line=1 col=22
+DECIMAL_LITERAL 231        line=1 col=25
+STRING_LITERAL  z\"K     line=1 col=40
+EOF

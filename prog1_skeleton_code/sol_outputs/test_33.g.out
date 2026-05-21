@@ -1,0 +1,9 @@
+STRING          string     line=1 col=0
+UNION           union      line=1 col=7
+ID              __C        line=1 col=13
+DECIMAL_LITERAL 7          line=1 col=19
+DECIMAL_LITERAL 2          line=1 col=21
+DECIMAL_LITERAL 03         line=1 col=23
+STRING_LITERAL  rW      line=1 col=41
+STRING_LITERAL  zO\"     line=1 col=57
+EOF

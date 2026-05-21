@@ -1,0 +1,10 @@
+NOT             !          line=1 col=0
+ID              __Fi       line=1 col=3
+ID              __D        line=1 col=8
+ID              _J_7_r     line=1 col=16
+ID              ___m__     line=1 col=23
+ID              _hU        line=1 col=31
+DECIMAL_LITERAL 0XA        line=1 col=36
+STRING_LITERAL  x\"ô     line=1 col=57
+STRING_LITERAL  H\"     line=1 col=75
+EOF

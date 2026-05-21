@@ -1,0 +1,12 @@
+OR              ||         line=1 col=0
+RETURN          return     line=1 col=4
+ID              _UZ_y      line=1 col=12
+ID              _Z         line=1 col=18
+DECIMAL_LITERAL 8          line=1 col=21
+DECIMAL_LITERAL 0          line=1 col=23
+STRING_LITERAL  C
+
+      line=1 col=42
+STRING_LITERAL  f
+Tm      line=1 col=57
+EOF

@@ -1,0 +1,6 @@
+BREAK           break      line=1 col=0
+ID              _O0        line=1 col=6
+DECIMAL_LITERAL 2          line=1 col=11
+STRING_LITERAL  s'
+ye      line=1 col=25
+EOF
